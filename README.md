@@ -14,7 +14,7 @@ Baixe o repositório e dê dois cliques em `index.html`. Não precisa de interne
 
 ## Imagens e vídeos dos sinais
 
-As cartas de configuração de mão e de sinal leem arquivos da pasta `midia/`. Use os nomes abaixo, sem acento e em minúsculas:
+As cartas de configuração de mão e de sinal leem arquivos da pasta `midia/`.
 
 | Conceito | Configuração de mão | Sinal |
 | --- | --- | --- |
