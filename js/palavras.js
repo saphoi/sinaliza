@@ -24,7 +24,7 @@ const PALAVRAS = [
   { id: "computador", palavra: "COMPUTADOR",
     desenho: `<svg viewBox="0 0 100 100"><g ${K}><rect x="12" y="12" width="76" height="50" rx="5" fill="#4A4F5C"/><rect x="19" y="19" width="62" height="36" fill="#9ED8F5"/><path d="M44 62l-3 12h18l-3-12" fill="#4A4F5C"/><rect x="16" y="78" width="68" height="12" rx="3" fill="#D9DCE3"/><path d="M24 84h4M34 84h4M44 84h12M62 84h4M72 84h4" stroke-width="3"/></g></svg>` },
 
-  /* --- palavras novas (ainda sem imagem e vídeo do INES) --- */
+  /* --- palavras acrescentadas depois --- */
   { id: "lapis", palavra: "LÁPIS",
     desenho: `<svg viewBox="0 0 100 100"><g ${K} transform="rotate(-38 50 50)"><rect x="43" y="10" width="14" height="12" rx="3" fill="#F49AB0"/><rect x="43" y="20" width="14" height="7" fill="#C9CED6"/><rect x="43" y="27" width="14" height="45" fill="#F2C230"/><path d="M50 30v40" stroke-width="2.5"/><path d="M43 72h14l-7 17z" fill="#F1D3A1"/><path d="M48 84.5h4l-2 4.5z" fill="#1F1A24"/></g></svg>` },
   { id: "livro", palavra: "LIVRO",
