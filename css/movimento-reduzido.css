@@ -1,0 +1,5 @@
+/* Carregado por último: desliga animações para quem pede menos movimento */
+@media (prefers-reduced-motion: reduce){
+  #play::after,.card.can::after,.rays,.ph-sign .arc{animation:none}
+  .confetti{display:none}
+}

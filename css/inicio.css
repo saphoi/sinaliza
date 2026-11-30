@@ -1,0 +1,14 @@
+/* ---------- INÍCIO ---------- */
+#s-home{display:none; place-items:center}
+#s-home.on{display:grid}
+.home-wrap{display:grid; justify-items:center; gap:min(7vmin,48px)}
+.logo{position:relative; width:min(54vmin,340px); height:min(30vmin,190px)}
+.logo .card{position:absolute; top:0; left:50%; --cw:min(17vmin,108px)}
+.logo .card:nth-child(1){transform:translateX(-160%) rotate(-12deg) translateY(10%)}
+.logo .card:nth-child(2){transform:translateX(-50%)}
+.logo .card:nth-child(3){transform:translateX(60%) rotate(12deg) translateY(10%)}
+#play{width:min(34vmin,210px); aspect-ratio:1; border-radius:50%; border:0; background:var(--obj); box-shadow:0 10px 0 #B98D10; cursor:pointer; display:grid; place-items:center; position:relative}
+#play svg{width:44%; margin-left:9%}
+#play::after{content:""; position:absolute; inset:-14px; border-radius:50%; border:4px solid rgba(255,255,255,.7); animation:halo 1.8s ease-out infinite}
+#play:active{transform:translateY(6px); box-shadow:0 4px 0 #B98D10}
+@keyframes halo{0%{transform:scale(.92); opacity:.9} 100%{transform:scale(1.18); opacity:0}}
