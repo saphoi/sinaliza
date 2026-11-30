@@ -2,7 +2,7 @@
    ARQUIVOS DO INES (ficam na pasta "midia", ao lado deste arquivo)
    Configuração de mão:  midia/mao/escola.png
    Vídeo do sinal:       midia/sinal/escola.mp4
-   Use os nomes: escola, caneta, caderno, professor, mochila, computador
+   O nome de cada arquivo é o "id" da palavra em js/palavras.js
    (sem acento, letras minúsculas).
    Se um arquivo não existir, a carta mostra uma versão provisória.
    ========================================================= */
@@ -29,7 +29,6 @@ const T = {
   idleFirst: 700      // na primeira jogada da primeira partida: aponta quase na hora
 };
 
-const C = ["escola","caneta","caderno","professor","mochila","computador"];
-
-/* palavra em português embaixo de cada carta (letra bastão) */
-const WORD = { escola: "ESCOLA", caneta: "CANETA", caderno: "CADERNO", professor: "PROFESSOR", mochila: "MOCHILA", computador: "COMPUTADOR" };
+/* quantas palavras cada partida sorteia (3 para cada jogador).
+   A mesa foi desenhada para 6 cartas por fileira: mudar isto exige ajustar o layout. */
+const PALAVRAS_POR_PARTIDA = 6;
