@@ -30,14 +30,14 @@ As cartas de configuração de mão e de sinal leem arquivos da pasta `midia/`, 
 | professor | `midia/mao/professor.jpg` | `midia/sinal/professor.mp4` | sim |
 | mochila | `midia/mao/mochila.jpg` | `midia/sinal/mochila.mp4` | sim |
 | computador | `midia/mao/computador.jpg` | `midia/sinal/computador.mp4` | sim |
-| lapis | `midia/mao/lapis.jpg` | `midia/sinal/lapis.mp4` | falta |
-| livro | `midia/mao/livro.jpg` | `midia/sinal/livro.mp4` | falta |
-| borracha | `midia/mao/borracha.jpg` | `midia/sinal/borracha.mp4` | falta |
-| regua | `midia/mao/regua.jpg` | `midia/sinal/regua.mp4` | falta |
-| tesoura | `midia/mao/tesoura.jpg` | `midia/sinal/tesoura.mp4` | falta |
-| cola | `midia/mao/cola.jpg` | `midia/sinal/cola.mp4` | falta |
-| mesa | `midia/mao/mesa.jpg` | `midia/sinal/mesa.mp4` | falta |
-| cadeira | `midia/mao/cadeira.jpg` | `midia/sinal/cadeira.mp4` | falta |
+| lapis | `midia/mao/lapis.jpg` | `midia/sinal/lapis.mp4` | sim |
+| livro | `midia/mao/livro.jpg` | `midia/sinal/livro.mp4` | sim |
+| borracha | `midia/mao/borracha.jpg` | `midia/sinal/borracha.mp4` | sim |
+| regua | `midia/mao/regua.jpg` | `midia/sinal/regua.mp4` | sim |
+| tesoura | `midia/mao/tesoura.jpg` | `midia/sinal/tesoura.mp4` | sim |
+| cola | `midia/mao/cola.jpg` | `midia/sinal/cola.mp4` | sim |
+| mesa | `midia/mao/mesa.jpg` | `midia/sinal/mesa.mp4` | sim |
+| cadeira | `midia/mao/cadeira.jpg` | `midia/sinal/cadeira.mp4` | sim |
 
 Imagens podem ser `.png`, `.jpg`, `.jpeg`, `.gif` ou `.webp`; vídeos, `.mp4` ou `.webm`. Se um arquivo faltar, a carta aparece numa versão provisória e o jogo continua funcionando.
 
