@@ -31,7 +31,22 @@ Imagens podem ser `.png`, `.jpg`, `.jpeg`, `.gif` ou `.webp`; vídeos, `.mp4` ou
 
 ```
 sinaliza/
-├── index.html      o jogo inteiro (HTML, CSS e JavaScript)
+├── index.html              estrutura das telas (só HTML)
+├── css/
+│   ├── base.css            cores, tema claro/escuro, reset e telas
+│   ├── inicio.css          tela inicial
+│   ├── mesa.css            mesa, mão fantasma, demonstração e trio
+│   ├── cartas.css          cartas e suas animações
+│   ├── vitoria.css         tela de vitória
+│   └── movimento-reduzido.css  menos animação para quem pede (carregar por último)
+├── js/                     scripts comuns, carregados nesta ordem:
+│   ├── config.js           pastas de mídia, tempos e conceitos
+│   ├── arte.js             desenhos em SVG
+│   ├── util.js             utilitários ($, wait, shuffle…)
+│   ├── cartas.js           montagem das cartas, vídeo do sinal e efeitos
+│   ├── jogo.js             estado, regras, jogadas e computador
+│   ├── fantasma.js         mão fantasma
+│   └── telas.js            demonstração, telas, vitória e início
 └── midia/
     ├── mao/        imagens das configurações de mão
     └── sinal/      vídeos dos sinais
