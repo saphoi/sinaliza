@@ -1,0 +1,22 @@
+/* ---------- VITÓRIA ---------- */
+#s-win{display:none; place-items:center; overflow:hidden}
+#s-win.on{display:grid}
+.win-wrap{display:grid; justify-items:center; gap:min(5vmin,32px); position:relative; z-index:2}
+.winner{position:relative; width:min(40vmin,250px); aspect-ratio:1; display:grid; place-items:center}
+.rays{position:absolute; inset:-30%; border-radius:50%; background:repeating-conic-gradient(rgba(242,194,48,.28) 0 10deg, transparent 10deg 20deg); animation:spin 14s linear infinite; mask:radial-gradient(circle, #000 35%, transparent 70%); -webkit-mask:radial-gradient(circle, #000 35%, transparent 70%)}
+@keyframes spin{to{transform:rotate(360deg)}}
+.winner .avatar{--cw:min(38vmin,236px); width:100%; position:relative; box-shadow:0 0 0 8px var(--obj)}
+.wtrios{display:flex; gap:min(5vmin,30px)}
+.wt{--cw:min(12vmin,74px); position:relative; width:var(--cw); height:calc(var(--cw)*1.36)}
+.wt::before,.wt::after{content:""; position:absolute; inset:0; border-radius:calc(var(--cw)*.12)}
+.wt::before{background:var(--green); transform:rotate(12deg) translate(14%,4%)}
+.wt::after{background:var(--blue); transform:rotate(6deg) translate(7%,2%)}
+.wt .front{position:absolute; inset:0; transform:none; --frame:var(--obj); z-index:1}
+.wbtns{display:flex; gap:24px; align-items:center}
+#again{width:min(24vmin,140px); aspect-ratio:1; border-radius:50%; border:0; background:var(--obj); box-shadow:0 8px 0 #B98D10; display:grid; place-items:center; cursor:pointer}
+#again svg{width:50%}
+#home{width:min(13vmin,74px); aspect-ratio:1; border-radius:50%; border:0; background:rgba(255,255,255,.16); display:grid; place-items:center; cursor:pointer}
+#home svg{width:50%}
+.confetti{position:absolute; inset:0; pointer-events:none; z-index:1}
+.confetti i{position:absolute; top:-6vh; width:12px; height:18px; border-radius:3px; animation:fall linear forwards}
+@keyframes fall{to{transform:translateY(115vh) rotate(760deg)}}

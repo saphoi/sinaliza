@@ -1,0 +1,43 @@
+/* ---------- CARTAS ---------- */
+.card{width:var(--cw); height:calc(var(--cw)*1.36); border:0; padding:0; background:none; position:relative; cursor:pointer; border-radius:calc(var(--cw)*.12); perspective:900px; transition:transform .25s}
+.inner{position:absolute; inset:0; border-radius:inherit; transform-style:preserve-3d; transition:transform var(--flip) cubic-bezier(.3,.7,.3,1)}
+.card.up .inner, .t-obj .inner{transform:rotateY(180deg)}
+.face{position:absolute; inset:0; border-radius:inherit; backface-visibility:hidden; -webkit-backface-visibility:hidden; overflow:hidden; display:grid; place-items:center; box-shadow:0 calc(var(--cw)*.05) 0 rgba(0,0,0,.28)}
+.front{transform:rotateY(180deg); background:var(--paper); border:calc(var(--cw)*.07) solid var(--frame); display:flex; flex-direction:column; align-items:stretch; justify-content:flex-start}
+.media{position:relative; flex:1 1 auto; min-height:0; display:grid; place-items:center; overflow:hidden}
+.word{flex:none; text-align:center; font-weight:800; color:var(--ink); letter-spacing:.02em; line-height:1; white-space:nowrap; font-size:min(calc(var(--cw)*.15), calc(var(--cw)*1.08 / var(--len,8))); padding:calc(var(--cw)*.05) 0 calc(var(--cw)*.06); background:var(--paper)}
+.front.static{transform:none; position:relative; width:var(--cw); height:calc(var(--cw)*1.36); border-radius:calc(var(--cw)*.12)}
+.back{background:var(--frame); color:#fff}
+.back::before{content:""; position:absolute; inset:7%; border:2px solid rgba(255,255,255,.55); border-radius:calc(var(--cw)*.07)}
+.back svg{width:52%}
+.t-obj{--frame:var(--obj); cursor:default} .t-blue{--frame:var(--blue)} .t-green{--frame:var(--green)}
+.illus{width:84%; height:92%; display:grid; place-items:center}
+.illus svg{width:100%; height:100%}
+.media img,.media video{position:absolute; inset:0; width:100%; height:100%; object-fit:contain; background:#fff; display:block}
+.ph{display:grid; place-items:center}
+.ph-hand{color:var(--blue); background:repeating-linear-gradient(45deg,#fff 0 7px,#EEF3FB 7px 14px)}
+.ph-sign{color:var(--green); background:repeating-linear-gradient(45deg,#fff 0 7px,#EAF6EF 7px 14px)}
+.ph > svg{width:62%; max-height:84%}
+.ph-sign .arc{animation:wob 1.1s ease-in-out infinite alternate; transform-origin:50% 70%}
+@keyframes wob{from{transform:rotate(-8deg)} to{transform:rotate(8deg)}}
+.prog{flex:none; align-self:center; width:80%; height:calc(var(--cw)*.05); min-height:3px; margin-bottom:calc(var(--cw)*.06); background:rgba(0,0,0,.12); border-radius:9px; overflow:hidden}
+.prog i{display:block; height:100%; width:0; background:var(--green)}
+.playing .prog i{animation:prog var(--dur) linear forwards}
+@keyframes prog{to{width:100%}}
+
+.card.can::after{content:""; position:absolute; inset:calc(var(--cw)*-.07); border-radius:calc(var(--cw)*.17); border:3px solid var(--ring); opacity:0; animation:ringp 1.3s ease-in-out infinite; pointer-events:none}
+@keyframes ringp{50%{opacity:.9; transform:scale(1.03)}}
+.card.sel{transform:translateY(-16%)}
+.card.sel::after{content:""; position:absolute; inset:calc(var(--cw)*-.07); border-radius:calc(var(--cw)*.17); border:3px solid var(--ring); pointer-events:none}
+.card.lifted .inner,.card.gone .inner{opacity:0}
+.card.lifted,.card.gone{cursor:default}
+.card.lifted::before,.card.gone::before{content:""; position:absolute; inset:0; border-radius:inherit; border:2px dashed rgba(255,255,255,.28)}
+.shake{animation:shake .45s}
+@keyframes shake{20%{transform:translateX(-9%)} 40%{transform:translateX(8%)} 60%{transform:translateX(-6%)} 80%{transform:translateX(4%)}}
+.mark{position:absolute; left:50%; top:50%; width:58%; aspect-ratio:1; border-radius:50%; display:grid; place-items:center; z-index:5; border:3px solid #fff; transform:translate(-50%,-50%) scale(0); animation:pop .28s cubic-bezier(.3,1.6,.5,1) forwards; pointer-events:none}
+.mark.ok{background:var(--ok)} .mark.bad{background:var(--bad)}
+.mark svg{width:62%}
+@keyframes pop{to{transform:translate(-50%,-50%) scale(1)}}
+.att{position:absolute; right:-30%; bottom:-22%; width:62%; height:calc(var(--cw)*.62*1.36); transform:rotate(9deg); z-index:3; pointer-events:none; --cw:inherit}
+.att .front{transform:none; --frame:var(--blue); border-width:calc(var(--cw)*.045); border-radius:calc(var(--cw)*.08)}
+.flyer{position:fixed !important; margin:0; transform-origin:0 0; transition:transform var(--fly) cubic-bezier(.4,.1,.3,1); z-index:60; pointer-events:none}
