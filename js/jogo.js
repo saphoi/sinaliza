@@ -5,14 +5,21 @@ let S = null, demoSeen = false, firstGame = true, idleTimer = null;
 const alive = st => st === S;
 
 /* ---------------- estado e mesa ---------------- */
+/* a demonstração usa sempre as mesmas palavras e posições, para a mão fantasma acertar e errar onde deve */
+const DEMO = {
+  objs:  ["escola","caneta","caderno","professor","mochila","computador"],
+  blue:  ["mochila","escola","computador","caneta","professor","caderno"],
+  green: ["caderno","professor","escola","mochila","computador","caneta"]
+};
 function newState(demo) {
-  const cs = demo ? C.slice() : shuffle(C.slice());
+  // cada partida sorteia suas palavras; azuis e verdes são as mesmas, em ordens diferentes
+  const cs = demo ? DEMO.objs : shuffle(C.slice()).slice(0, PALAVRAS_POR_PARTIDA);
   S = {
     demo, turn: 0, phase: "idle", busy: true, sel: null, blueSel: null,
     rig: !demo && firstGame,
     players: [0, 1].map(p => ({ objs: cs.slice(p * 3, p * 3 + 3).map(c => ({ c, done: false })), trios: 0 })),
-    blue: (demo ? ["mochila","escola","computador","caneta","professor","caderno"] : shuffle(C.slice())).map(c => ({ c, up: false, gone: false })),
-    green: (demo ? ["caderno","professor","escola","mochila","computador","caneta"] : shuffle(C.slice())).map(c => ({ c, up: false, gone: false })),
+    blue: (demo ? DEMO.blue : shuffle(cs.slice())).map(c => ({ c, up: false, gone: false })),
+    green: (demo ? DEMO.green : shuffle(cs.slice())).map(c => ({ c, up: false, gone: false })),
     mem: { blue: {}, green: {} }
   };
   build();
